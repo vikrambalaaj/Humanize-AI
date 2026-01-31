@@ -1,0 +1,22 @@
+# CrewAI Multi-Agent Framework
+crewai>=0.51.0
+crewai-tools>=0.8.0
+
+# LLM Provider
+openai>=1.12.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+
+# UI Framework
+streamlit>=1.31.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Text Analysis
+textstat>=0.7.3
+nltk>=3.8.1
+
+# Utilities
+pydantic>=2.5.0
+rich>=13.7.0
